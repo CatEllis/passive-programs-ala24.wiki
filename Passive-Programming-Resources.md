@@ -1,3 +1,7 @@
 * [Color Our Collections (New York Academy of Medicine)](https://library.nyam.org/colorourcollections/)
 * [Canva](https://www.canva.com)
 * [3 Quick Banned Books Week Ideas (5 Minute Librarian)](http://www.5minlib.com/2017/09/3-quick-banned-books-week-ideas.html)
+* [Bookish Bingo (BookishFirst)](https://forum.bookishfirst.com/c/book-talk/bookish-bingo/9)
+* [Teen Services 101: So You Want to Do Teen Programming, but What About the Books? by Karen Jensen (Teen Librarian Toolbox)](https://teenlibrariantoolbox.com/2019/06/12/teen-services-101-so-you-want-to-do-teen-programming-but-what-about-the-books/)
+* [Great Picks for "Take and Make" Kits (Y.A. Awesomesauce)](https://www.yaawesomesauce.com/blog/great-picks-for-take-and-make-kits)
+* [Programming Librarian](https://programminglibrarian.org/programs?library_type=All&topic=949)
